@@ -17,13 +17,12 @@
 
 ## Capturas de tela
 
-<!-- 📸 PLACEHOLDER: adicione um print real em docs/screenshot.png e remova este comentário. -->
-
+<!-- 📸 TODO: gere seu wrapped, tire um print e salve em docs/screenshot.png. Depois descomente abaixo. -->
+<!--
 ![Captura de tela dos slides do DevWrapped](docs/screenshot.png)
 
-<!-- 🎬 PLACEHOLDER: adicione um GIF curto (navegação entre slides) em docs/demo.gif e remova este comentário. -->
-
 ![GIF de demonstração do DevWrapped](docs/demo.gif)
+-->
 
 ## Funcionalidades
 
