@@ -29,7 +29,7 @@
 
 O projeto está pronto para a Vercel (App Router + rota de OG image no runtime Node.js).
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Flucassanchezcorsi%2Fdevwrapped&env=GITHUB_TOKEN&project-name=devwrapped&repository-name=devwrapped)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FLucasCorsii%2Fdevwrapped&env=GITHUB_TOKEN&project-name=devwrapped&repository-name=devwrapped)
 
 > O passo de `GITHUB_TOKEN` é opcional, mas recomendado (veja abaixo).
 
