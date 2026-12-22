@@ -33,7 +33,7 @@ O projeto está pronto para a Vercel (App Router + rota de OG image no runtime N
 
 > Troque `SEU_USUARIO/devwrapped` pela URL do seu repositório. O passo de `GITHUB_TOKEN` é opcional, mas recomendado (veja abaixo).
 
-Depois do deploy, defina a URL de produção como domínio do projeto para que os links do card e as tags Open Graph apontem para o endereço correto (a Vercel injeta `VERCEL_URL` automaticamente; também aceitamos `NEXT_PUBLIC_SITE_URL`).
+Depois do deploy, defina a URL de produção como domínio do projeto para que os links do card e as tags Open Graph apontem para o endereço correto (a Vercel injeta `VERCEL_URL` automaticamente; também aceitamos `SITE_URL`).
 
 ## Funcionalidades
 
