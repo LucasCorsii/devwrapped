@@ -1,13 +1,17 @@
 /** URL pública do site, usada em metadata e no card OG. */
 
 function resolveBaseUrl(): string {
-  const explicit = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  // 1) Configuração explícita (produção). SITE_URL é lida em runtime; NEXT_PUBLIC_* é fixada no build.
+  const explicit = process.env.SITE_URL?.trim() || process.env.NEXT_PUBLIC_SITE_URL?.trim();
   if (explicit) return explicit.replace(/\/+$/, "");
 
+  // 2) Vercel: injeta VERCEL_URL automaticamente.
   const vercel = process.env.VERCEL_URL?.trim();
   if (vercel) return vercel.startsWith("http") ? vercel : `https://${vercel}`;
 
-  return "http://localhost:3000";
+  // 3) Local: usa a porta real do processo (`next start -p 5000` define PORT=5000).
+  const port = process.env.PORT?.trim();
+  return `http://localhost:${port || "3000"}`;
 }
 
 export function getBaseUrl(): string {
