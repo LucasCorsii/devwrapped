@@ -29,9 +29,9 @@
 
 O projeto está pronto para a Vercel (App Router + rota de OG image no runtime Node.js).
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=SEU_USUARIO/devwrapped&env=GITHUB_TOKEN&project-name=devwrapped&repository-name=devwrapped)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Flucassanchezcorsi%2Fdevwrapped&env=GITHUB_TOKEN&project-name=devwrapped&repository-name=devwrapped)
 
-> Troque `SEU_USUARIO/devwrapped` pela URL do seu repositório. O passo de `GITHUB_TOKEN` é opcional, mas recomendado (veja abaixo).
+> O passo de `GITHUB_TOKEN` é opcional, mas recomendado (veja abaixo).
 
 Depois do deploy, defina a URL de produção como domínio do projeto para que os links do card e as tags Open Graph apontem para o endereço correto (a Vercel injeta `VERCEL_URL` automaticamente; também aceitamos `SITE_URL`).
 
@@ -164,3 +164,7 @@ assets/fonts/              # Poppins (SIL Open Font License) usada no card e nos
 
 - Fonte [Poppins](https://fonts.google.com/specimen/Poppins) — SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
 - Logotipo e dados do GitHub são marcas/propriedade do GitHub, Inc. Este projeto não é oficial nem afiliado ao GitHub.
+
+## Licença
+
+[MIT](LICENSE) © Lucas Sanchez Corsi
