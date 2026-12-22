@@ -5,7 +5,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lucassanchezcorsi/devwrapped.git"
+    "url": "git+https://github.com/LucasCorsii/devwrapped.git"
   },
   "scripts": {
     "dev": "next dev --turbopack",
