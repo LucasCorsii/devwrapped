@@ -1,0 +1,9 @@
+# Finais de linha normalizados em LF (o deploy roda em Linux; o dev pode ser em Windows).
+* text=auto eol=lf
+
+# Binários
+*.ttf binary
+*.png binary
+*.ico binary
+*.woff binary
+*.woff2 binary
