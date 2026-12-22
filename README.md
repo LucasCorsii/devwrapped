@@ -25,16 +25,6 @@
 
 ![GIF de demonstração do DevWrapped](docs/demo.gif)
 
-## Deploy na Vercel
-
-O projeto está pronto para a Vercel (App Router + rota de OG image no runtime Node.js).
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FLucasCorsii%2Fdevwrapped&env=GITHUB_TOKEN&project-name=devwrapped&repository-name=devwrapped)
-
-> O passo de `GITHUB_TOKEN` é opcional, mas recomendado (veja abaixo).
-
-Depois do deploy, defina a URL de produção como domínio do projeto para que os links do card e as tags Open Graph apontem para o endereço correto (a Vercel injeta `VERCEL_URL` automaticamente; também aceitamos `SITE_URL`).
-
 ## Funcionalidades
 
 - **Home** (`/`) — input de usuário + botão “Gerar meu Wrapped”, com validação e exemplos.
@@ -102,11 +92,6 @@ Números estimados aparecem com o selo **“Estimado”** na interface e no card
 cp .env.example .env.local
 # edite .env.local e cole o token em GITHUB_TOKEN
 ```
-
-### Usar na Vercel
-
-- **Dashboard:** Project → Settings → Environment Variables → adicione `GITHUB_TOKEN`.
-- **CLI:** `vercel env add GITHUB_TOKEN` (cole o token quando solicitado) e faça um novo deploy.
 
 > O token nunca vai para o navegador: ele só é lido no servidor (`lib/github/*`).
 
